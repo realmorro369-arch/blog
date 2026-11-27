@@ -4,6 +4,7 @@ date: 2026-10-02 01:15
 tags:
   - 写作
   - 博客
+cover: "https://t.alcy.cc/ycy/?cover=1795768611539"
 published: true
 ---
 
