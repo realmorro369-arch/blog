@@ -1,7 +1,9 @@
 ---
 title: "Back Home"
 date: 2026-11-27 08:41
-tags: []
+tags:
+  - 无聊
+cover: "https://t.alcy.cc/ycy/?cover=1796549286593"
 published: true
 ---
 
